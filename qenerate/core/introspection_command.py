@@ -12,4 +12,4 @@ class IntrospectionCommand:
         if request.status_code == requests.codes.ok:
             print(json.dumps(request.json(), indent=4))  # ruff: ignore[print]
             return
-        raise Exception(f"Could not query {url}")  # ruff: ignore[raise-vanilla-class]
+        raise Exception(f"Could not query {url}")  # ruff: ignore[raise-exception-or-base-exception]
