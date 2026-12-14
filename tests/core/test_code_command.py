@@ -1,4 +1,4 @@
-# ruff: file-ignore[no-self-use, unused-method-argument, hardcoded-temp-file, os-path-exists]
+# ruff: file-ignore[unused-self, unused-method-parameter, hardcoded-temp-file, os-path-exists]
 import os
 from pathlib import Path
 from typing import TYPE_CHECKING
